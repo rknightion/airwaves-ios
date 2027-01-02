@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: {persist-credentials: false}
-      - uses: rknightion/.github/.github/actions/setup-just@2efa67952feb364ad519f84e2d1401387716f273 # v1.72.1
+      - uses: rknightion/.github/.github/actions/setup-just@939a8c57bb5737d6399ae072c0830048356a0486 # v1.72.2
       - name: Show the toolchain
         run: xcodebuild -version && swift --version
       - name: Check and test the package
@@ -50,7 +50,7 @@ jobs:
           ref: 9794128706868d2d62c4dc725d2e640bf8dd989f
           path: viewer
           persist-credentials: false
-      - uses: rknightion/.github/.github/actions/setup-just@2efa67952feb364ad519f84e2d1401387716f273 # v1.72.1
+      - uses: rknightion/.github/.github/actions/setup-just@939a8c57bb5737d6399ae072c0830048356a0486 # v1.72.2
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with: {version: '0.14.0', enable-cache: false, github-token: '', download-from-astral-mirror: false}
       - name: Prepare FFmpeg and Swift 6.4 for the loopback contract tests
